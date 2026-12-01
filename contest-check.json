@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T10:29:57Z",
-  "generatedAtEpochSeconds": 1796034597,
+  "generatedAt": "2026-12-01T18:02:19Z",
+  "generatedAtEpochSeconds": 1796148139,
   "run": {
     "status": "SUCCESS",
-    "message": "Check only: 0 contest(s) qualify.",
-    "workflowRunUrl": "https://github.com/Sanchit1802/ContestPilot/actions/runs/46400534207"
+    "message": "Check only: 1 contest(s) qualify.",
+    "workflowRunUrl": "https://github.com/Sanchit1802/ContestPilot/actions/runs/46710029083"
   },
   "codeforces": {
     "handle": "sanchit07",
@@ -14,13 +14,33 @@
   "registrations": [
     {
       "platform": "CODEFORCES",
-      "contestId": "2286",
-      "contestName": "Kotlin Heroes: Practice 15",
-      "startTimeSeconds": 1796135400,
+      "contestId": "2282",
+      "contestName": "Kotlin Heroes: Episode 15",
+      "startTimeSeconds": 1796740500,
       "division": "OTHER",
       "status": "SKIPPED",
       "message": "division is not selected for auto-registration",
-      "updatedAtEpochSeconds": 1796034597
+      "updatedAtEpochSeconds": 1796148139
+    },
+    {
+      "platform": "CODEFORCES",
+      "contestId": "2291",
+      "contestName": "ICPC 2026 Online Challenge 2 powered by Huawei",
+      "startTimeSeconds": 1796727600,
+      "division": "OTHER",
+      "status": "SKIPPED",
+      "message": "division is not selected for auto-registration",
+      "updatedAtEpochSeconds": 1796148139
+    },
+    {
+      "platform": "CODEFORCES",
+      "contestId": "2294",
+      "contestName": "Codeforces Round 1139 (Div. 2)",
+      "startTimeSeconds": 1796481300,
+      "division": "DIV_2",
+      "status": "PENDING",
+      "message": "Qualifies for auto-registration on the next registration run.",
+      "updatedAtEpochSeconds": 1796148139
     }
   ]
 }
