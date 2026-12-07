@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T09:24:42Z",
-  "generatedAtEpochSeconds": 1796549082,
+  "generatedAt": "2026-12-07T10:28:02Z",
+  "generatedAtEpochSeconds": 1796639282,
   "run": {
     "status": "SUCCESS",
     "message": "Check only: 1 contest(s) qualify.",
-    "workflowRunUrl": "https://github.com/Sanchit1802/ContestPilot/actions/runs/47632948245"
+    "workflowRunUrl": "https://github.com/Sanchit1802/ContestPilot/actions/runs/47800397368"
   },
   "codeforces": {
     "handle": "sanchit07",
@@ -14,13 +14,23 @@
   "registrations": [
     {
       "platform": "CODEFORCES",
+      "contestId": "2296",
+      "contestName": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "startTimeSeconds": 1797149100,
+      "division": "OTHER",
+      "status": "SKIPPED",
+      "message": "division is not selected for auto-registration",
+      "updatedAtEpochSeconds": 1796639282
+    },
+    {
+      "platform": "CODEFORCES",
       "contestId": "2282",
       "contestName": "Kotlin Heroes: Episode 15",
       "startTimeSeconds": 1796740500,
       "division": "OTHER",
       "status": "SKIPPED",
       "message": "division is not selected for auto-registration",
-      "updatedAtEpochSeconds": 1796549082
+      "updatedAtEpochSeconds": 1796639282
     },
     {
       "platform": "CODEFORCES",
@@ -30,7 +40,7 @@
       "division": "OTHER",
       "status": "SKIPPED",
       "message": "division is not selected for auto-registration",
-      "updatedAtEpochSeconds": 1796549082
+      "updatedAtEpochSeconds": 1796639282
     },
     {
       "platform": "CODEFORCES",
@@ -40,7 +50,7 @@
       "division": "DIV_3",
       "status": "PENDING",
       "message": "Qualifies for auto-registration on the next registration run.",
-      "updatedAtEpochSeconds": 1796549082
+      "updatedAtEpochSeconds": 1796639282
     }
   ]
 }
