@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T07:54:06Z",
-  "generatedAtEpochSeconds": 1797926046,
+  "generatedAt": "2026-12-23T07:46:15Z",
+  "generatedAtEpochSeconds": 1798011975,
   "run": {
     "status": "SUCCESS",
-    "message": "Check only: 4 contest(s) qualify.",
-    "workflowRunUrl": "https://github.com/Sanchit1802/ContestPilot/actions/runs/51004736211"
+    "message": "Check only: 2 contest(s) qualify.",
+    "workflowRunUrl": "https://github.com/Sanchit1802/ContestPilot/actions/runs/51279228155"
   },
   "codeforces": {
     "handle": "sanchit07",
@@ -14,33 +14,13 @@
   "registrations": [
     {
       "platform": "CODEFORCES",
-      "contestId": "2302",
-      "contestName": "Codeforces Round 1142 (Div. 1)",
-      "startTimeSeconds": 1797950100,
-      "division": "DIV_1",
+      "contestId": "2301",
+      "contestName": "Good Bye 2026",
+      "startTimeSeconds": 1798554900,
+      "division": "OTHER",
       "status": "SKIPPED",
       "message": "division is not selected for auto-registration",
-      "updatedAtEpochSeconds": 1797926046
-    },
-    {
-      "platform": "CODEFORCES",
-      "contestId": "2303",
-      "contestName": "Codeforces Round 1142 (Div. 2)",
-      "startTimeSeconds": 1797950100,
-      "division": "DIV_2",
-      "status": "PENDING",
-      "message": "Qualifies for auto-registration on the next registration run.",
-      "updatedAtEpochSeconds": 1797926046
-    },
-    {
-      "platform": "CODEFORCES",
-      "contestId": "2304",
-      "contestName": "Codeforces Round 1142 (Div. 3)",
-      "startTimeSeconds": 1797950100,
-      "division": "DIV_3",
-      "status": "PENDING",
-      "message": "Qualifies for auto-registration on the next registration run.",
-      "updatedAtEpochSeconds": 1797926046
+      "updatedAtEpochSeconds": 1798011975
     },
     {
       "platform": "CODEFORCES",
@@ -50,7 +30,7 @@
       "division": "DIV_3",
       "status": "PENDING",
       "message": "Qualifies for auto-registration on the next registration run.",
-      "updatedAtEpochSeconds": 1797926046
+      "updatedAtEpochSeconds": 1798011975
     },
     {
       "platform": "CODEFORCES",
@@ -60,7 +40,7 @@
       "division": "DIV_2",
       "status": "PENDING",
       "message": "Qualifies for auto-registration on the next registration run.",
-      "updatedAtEpochSeconds": 1797926046
+      "updatedAtEpochSeconds": 1798011975
     }
   ]
 }
