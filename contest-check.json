@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T07:45:42Z",
-  "generatedAtEpochSeconds": 1798271142,
+  "generatedAt": "2026-12-27T07:42:43Z",
+  "generatedAtEpochSeconds": 1798357363,
   "run": {
     "status": "SUCCESS",
-    "message": "Check only: 1 contest(s) qualify.",
-    "workflowRunUrl": "https://github.com/Sanchit1802/ContestPilot/actions/runs/51917309015"
+    "message": "Check only: 0 contest(s) qualify.",
+    "workflowRunUrl": "https://github.com/Sanchit1802/ContestPilot/actions/runs/52076598931"
   },
   "codeforces": {
     "handle": "sanchit07",
@@ -20,17 +20,7 @@
       "division": "OTHER",
       "status": "SKIPPED",
       "message": "division is not selected for auto-registration",
-      "updatedAtEpochSeconds": 1798271142
-    },
-    {
-      "platform": "CODEFORCES",
-      "contestId": "2300",
-      "contestName": "Codeforces Round 1144 (Div. 2)",
-      "startTimeSeconds": 1798295700,
-      "division": "DIV_2",
-      "status": "PENDING",
-      "message": "Qualifies for auto-registration on the next registration run.",
-      "updatedAtEpochSeconds": 1798271142
+      "updatedAtEpochSeconds": 1798357363
     }
   ]
 }
